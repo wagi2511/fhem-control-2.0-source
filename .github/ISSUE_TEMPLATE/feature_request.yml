@@ -1,0 +1,12 @@
+name: Feature request
+description: Propose an improvement without disclosing private setup
+body:
+  - type: markdown
+    attributes:
+      value: "No credentials, private URLs, backups or security reports. See SECURITY.md."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and proposed solution
+    validations:
+      required: true

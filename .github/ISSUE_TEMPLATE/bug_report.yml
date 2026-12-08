@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible issue without private data
+body:
+  - type: markdown
+    attributes:
+      value: "Do not submit security vulnerabilities, credentials, backup files, private addresses, device names or unsanitized screenshots here. See SECURITY.md."
+  - type: input
+    id: version
+    attributes:
+      label: App version and build
+      placeholder: "e.g. 1.4.0 (17)"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Sanitized reproduction steps
+      description: Use example.invalid instead of real servers.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true

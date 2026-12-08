@@ -1,0 +1,17 @@
+# Third-party notices / Drittanbieterhinweise
+
+## English
+
+The project's [MIT license](../LICENSE) applies to its own code only. The offline [Build-17 license inventory](../src/data/thirdPartyLicenses.build17.candidate.generated.json) contains all original license/notice texts for **187 identified third-party works** (114 native Pod roots, 52 Metro JavaScript packages, and 21 third-party IPA assets; three own icon assets are excluded). It preserves 41 distinct original texts, including attribution and relevant third-party notices. The in-app **Settings → Licenses** screen uses this same inventory without network access. The historical `candidate` filename/status belongs to the source actually submitted to Apple; the subsequent targeted reconciliation confirmed these offline texts for build 17. Public-export provenance metadata is redacted, not the texts.
+
+The [CycloneDX 1.6 runtime SBOM](../sbom/fhem-control-1.4.0-build17-runtime.cdx.json) lists those same 187 works and their reported license designations. Its scope is the identified iOS runtime/native/assets inventory, **not** every development-time npm dependency, nor a reproduction of private signing/build evidence. The inventory's `licenseTextOrigin` identifies publicly accessible upstream sources. Some original `licenseFile` paths describe historical source locations rather than files shipped alongside this export; use the embedded `licenseText`/`noticeText` fields for the complete text. All private evidence and approval records are retained outside this repository.
+
+The optional public Third-Party HTML page was withdrawn; it is not needed for the identified notices because the signed app provides the complete texts offline. This public source export does not link to the removed page. Third-party permissions are not replaced by MIT.
+
+## Deutsch
+
+Die [MIT-Lizenz](../LICENSE) des Projekts gilt nur für eigenen Code. Die offline enthaltene [Build-17-Lizenzliste](../src/data/thirdPartyLicenses.build17.candidate.generated.json) führt sämtliche Originaltexte für **187 zugeordnete Fremdwerke** auf (114 native Pod-Wurzeln, 52 Metro-JavaScript-Pakete und 21 fremde IPA-Ressourcen; drei eigene Icon-Ressourcen sind ausgenommen). Darin stehen 41 verschiedene Originaltexte einschließlich Zuschreibungen und einschlägiger Drittanbieterhinweise. Die App zeigt dieselben Daten offline unter **Einstellungen → Lizenzen**. Historische Bezeichnungen wie `candidate` entstammen dem tatsächlich eingereichten Quellstand; der spätere gezielte Abgleich bestätigte die Offline-Texte für Build 17. Im öffentlichen Export wurden lediglich interne Herkunftsmetadaten entfernt, nicht die Lizenztexte.
+
+Die [öffentliche CycloneDX-1.6-Laufzeit-SBOM](../sbom/fhem-control-1.4.0-build17-runtime.cdx.json) enthält dieselben 187 Werke und ihre Lizenzangaben. Sie umfasst zugeordnete iOS-Laufzeit-/Native-/Asset-Werke, **nicht** sämtliche Entwicklungs-npm-Abhängigkeiten oder private Signierungs-/Buildnachweise. `licenseTextOrigin` verweist auf öffentliche Originalquellen; manche `licenseFile`-Pfade sind historische Herkunftsangaben, keine im Export vorhandenen Dateien. Maßgeblich sind die eingebetteten `licenseText`-/`noticeText`-Felder. Interne Nachweise und Freigabeprotokolle verbleiben außerhalb dieses Repositories.
+
+Die optionale öffentliche Drittanbieter-HTML-Seite wurde zurückgezogen und wird nicht verlinkt: Die signierte App enthält die geprüften Texte bereits offline. Die MIT-Projektlizenz ersetzt keine Drittanbieterbedingungen.

@@ -1,0 +1,2 @@
+sbom/*.cdx.json text eol=lf
+src/data/thirdPartyLicenses.development.generated.json text eol=lf

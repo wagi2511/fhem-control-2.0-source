@@ -1,0 +1,4322 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "FHEM Control 2.0",
+      "version": "1.4.0"
+    },
+    "properties": [
+      {
+        "name": "fhem-control:scope",
+        "value": "187 third-party works reconciled for iOS build 17: native Pod roots, Metro JavaScript packages, and distributed assets. Own work excluded. Not a complete npm development graph or a reproduction of private build evidence."
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:1",
+      "name": "boost",
+      "version": "1.84.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSL-1.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "boost"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:2",
+      "name": "DoubleConversion",
+      "version": "1.1.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "DoubleConversion"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:3",
+      "name": "EXConstants",
+      "version": "58.0.16",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-constants"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:4",
+      "name": "Expo",
+      "version": "58.0.25",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:5",
+      "name": "ExpoApplication",
+      "version": "58.1.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-application"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:6",
+      "name": "ExpoAsset",
+      "version": "58.0.21",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-asset"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:7",
+      "name": "ExpoDocumentPicker",
+      "version": "58.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-document-picker"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:8",
+      "name": "ExpoDomWebView",
+      "version": "58.0.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@expo/dom-webview"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:9",
+      "name": "ExpoFileSystem",
+      "version": "58.0.13",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-file-system"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:10",
+      "name": "ExpoFont",
+      "version": "58.0.12",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-font"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:11",
+      "name": "ExpoGlassEffect",
+      "version": "58.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-glass-effect"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:12",
+      "name": "ExpoKeepAwake",
+      "version": "58.0.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-keep-awake"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:13",
+      "name": "ExpoLinking",
+      "version": "58.0.17",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-linking"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:14",
+      "name": "ExpoLocalization",
+      "version": "58.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-localization"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:15",
+      "name": "ExpoLogBox",
+      "version": "58.0.15",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Expo monorepo / module ExpoLogBox"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:16",
+      "name": "ExpoModulesCore",
+      "version": "58.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-modules-core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:17",
+      "name": "ExpoModulesJSI",
+      "version": "58.0.23",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-modules-jsi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:18",
+      "name": "ExpoModulesWorklets",
+      "version": "58.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Expo monorepo / module ExpoModulesWorklets"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:19",
+      "name": "ExpoModulesWorkletsAdapter",
+      "version": "58.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Expo monorepo / module ExpoModulesWorkletsAdapter"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:20",
+      "name": "ExpoRouter",
+      "version": "58.0.31",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-router"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:21",
+      "name": "ExpoSecureStore",
+      "version": "58.0.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-secure-store"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:22",
+      "name": "ExpoSharing",
+      "version": "58.0.23",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-sharing"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:23",
+      "name": "ExpoStatusBar",
+      "version": "58.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-status-bar"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:24",
+      "name": "fast_float",
+      "version": "8.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "fast_float"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:25",
+      "name": "FBLazyVector",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:26",
+      "name": "fmt",
+      "version": "12.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT WITH fmt-exception"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "fmt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:27",
+      "name": "glog",
+      "version": "0.3.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause (including Jouni Malinen BSD notice)"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "glog"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:28",
+      "name": "hermes-engine",
+      "version": "260318099.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Hermes (React Native distribution)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:29",
+      "name": "RCT-Folly",
+      "version": "2024.11.18.00",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Folly"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:30",
+      "name": "RCTDeprecation",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:31",
+      "name": "RCTRequired",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:32",
+      "name": "RCTSwiftUI",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:33",
+      "name": "RCTSwiftUIWrapper",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:34",
+      "name": "RCTTypeSafety",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:35",
+      "name": "React",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:36",
+      "name": "React-bridging",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:37",
+      "name": "React-callinvoker",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:38",
+      "name": "React-Core",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:39",
+      "name": "React-Core-prebuilt",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:40",
+      "name": "React-CoreModules",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:41",
+      "name": "React-cxxreact",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:42",
+      "name": "React-cxxstableapi",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:43",
+      "name": "React-debug",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:44",
+      "name": "React-defaultsnativemodule",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:45",
+      "name": "React-domnativemodule",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:46",
+      "name": "React-Fabric",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:47",
+      "name": "React-FabricComponents",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:48",
+      "name": "React-FabricImage",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:49",
+      "name": "React-featureflags",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:50",
+      "name": "React-featureflagsnativemodule",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:51",
+      "name": "React-graphics",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:52",
+      "name": "React-hermes",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:53",
+      "name": "React-idlecallbacksnativemodule",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:54",
+      "name": "React-ImageManager",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:55",
+      "name": "React-intersectionobservernativemodule",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:56",
+      "name": "React-jserrorhandler",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:57",
+      "name": "React-jsi",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:58",
+      "name": "React-jsiexecutor",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:59",
+      "name": "React-jsinspector",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:60",
+      "name": "React-jsinspectorcdp",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:61",
+      "name": "React-jsinspectornetwork",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:62",
+      "name": "React-jsinspectortracing",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:63",
+      "name": "React-jsitooling",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:64",
+      "name": "React-jsitracing",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:65",
+      "name": "React-logger",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:66",
+      "name": "React-Mapbuffer",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:67",
+      "name": "React-microtasksnativemodule",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:68",
+      "name": "React-mutationobservernativemodule",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:69",
+      "name": "react-native-safe-area-context",
+      "version": "5.11.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-native-safe-area-context"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:70",
+      "name": "react-native-webview",
+      "version": "14.0.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-native-webview"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:71",
+      "name": "React-NativeModulesApple",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:72",
+      "name": "React-networking",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:73",
+      "name": "React-oscompat",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:74",
+      "name": "React-perflogger",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:75",
+      "name": "React-performancecdpmetrics",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:76",
+      "name": "React-performancetimeline",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:77",
+      "name": "React-RCTActionSheet",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:78",
+      "name": "React-RCTAnimatedModuleProvider",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:79",
+      "name": "React-RCTAnimation",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:80",
+      "name": "React-RCTAppDelegate",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:81",
+      "name": "React-RCTBlob",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:82",
+      "name": "React-RCTFabric",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:83",
+      "name": "React-RCTFBReactNativeSpec",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:84",
+      "name": "React-RCTImage",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:85",
+      "name": "React-RCTLinking",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:86",
+      "name": "React-RCTNetwork",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:87",
+      "name": "React-RCTRuntime",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:88",
+      "name": "React-RCTSettings",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:89",
+      "name": "React-RCTText",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:90",
+      "name": "React-RCTVibration",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:91",
+      "name": "React-rendererconsistency",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:92",
+      "name": "React-renderercss",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:93",
+      "name": "React-rendererdebug",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:94",
+      "name": "React-resizeobservernativemodule",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:95",
+      "name": "React-RuntimeApple",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:96",
+      "name": "React-RuntimeCore",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:97",
+      "name": "React-runtimeexecutor",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:98",
+      "name": "React-RuntimeHermes",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:99",
+      "name": "React-runtimescheduler",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:100",
+      "name": "React-timing",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:101",
+      "name": "React-utils",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:102",
+      "name": "React-viewtransitionnativemodule",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:103",
+      "name": "React-webperformancenativemodule",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:104",
+      "name": "ReactAppDependencyProvider",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:105",
+      "name": "ReactCodegen",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:106",
+      "name": "ReactCommon",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:107",
+      "name": "ReactNativeDependencies",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND BSD-3-Clause AND Apache-2.0 AND BSL-1.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native Dependencies and seven tagged prebuild inputs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:108",
+      "name": "RNCMaskedView",
+      "version": "0.3.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@react-native-masked-view/masked-view"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:109",
+      "name": "RNGestureHandler",
+      "version": "3.4.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-native-gesture-handler"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:110",
+      "name": "RNReanimated",
+      "version": "4.7.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-native-reanimated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:111",
+      "name": "RNScreens",
+      "version": "4.30.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-native-screens"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:112",
+      "name": "RNWorklets",
+      "version": "0.13.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-native-worklets"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:113",
+      "name": "SocketRocket",
+      "version": "0.7.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "SocketRocket"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:114",
+      "name": "Yoga",
+      "version": "0.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "native-pod-root"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:115",
+      "name": "@expo/cli",
+      "version": "58.1.20",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@expo/cli"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:116",
+      "name": "@expo/metro-runtime",
+      "version": "58.0.17",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@expo/metro-runtime"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:117",
+      "name": "@expo/vector-icons",
+      "version": "15.1.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@expo/vector-icons"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:118",
+      "name": "@radix-ui/react-compose-refs",
+      "version": "1.1.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@radix-ui/react-compose-refs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:119",
+      "name": "@radix-ui/react-slot",
+      "version": "1.5.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@radix-ui/react-slot"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:120",
+      "name": "@react-native-masked-view/masked-view",
+      "version": "0.3.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@react-native-masked-view/masked-view"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:121",
+      "name": "@react-native/asset-utils",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@react-native/asset-utils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:122",
+      "name": "@react-native/js-polyfills",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@react-native/js-polyfills"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:123",
+      "name": "@react-native/normalize-colors",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@react-native/normalize-colors"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:124",
+      "name": "@react-native/virtualized-lists",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@react-native/virtualized-lists"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:125",
+      "name": "@ungap/structured-clone",
+      "version": "1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "@ungap/structured-clone"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:126",
+      "name": "base64-js",
+      "version": "1.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "base64-js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:127",
+      "name": "bignumber.js",
+      "version": "11.1.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "bignumber.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:128",
+      "name": "expo",
+      "version": "58.0.25",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:129",
+      "name": "expo-application",
+      "version": "58.1.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-application"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:130",
+      "name": "expo-asset",
+      "version": "58.0.21",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-asset"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:131",
+      "name": "expo-constants",
+      "version": "58.0.16",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-constants"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:132",
+      "name": "expo-document-picker",
+      "version": "58.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-document-picker"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:133",
+      "name": "expo-file-system",
+      "version": "58.0.13",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-file-system"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:134",
+      "name": "expo-font",
+      "version": "58.0.12",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-font"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:135",
+      "name": "expo-glass-effect",
+      "version": "58.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-glass-effect"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:136",
+      "name": "expo-linking",
+      "version": "58.0.17",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-linking"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:137",
+      "name": "expo-localization",
+      "version": "58.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-localization"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:138",
+      "name": "expo-modules-core",
+      "version": "58.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-modules-core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:139",
+      "name": "expo-router",
+      "version": "58.0.31",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-router"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:140",
+      "name": "expo-secure-store",
+      "version": "58.0.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-secure-store"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:141",
+      "name": "expo-sharing",
+      "version": "58.0.23",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-sharing"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:142",
+      "name": "expo-status-bar",
+      "version": "58.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "expo-status-bar"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:143",
+      "name": "flow-enums-runtime",
+      "version": "0.0.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "flow-enums-runtime"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:144",
+      "name": "i18n-js",
+      "version": "4.5.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "i18n-js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:145",
+      "name": "invariant",
+      "version": "2.2.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "invariant"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:146",
+      "name": "lodash",
+      "version": "4.18.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "lodash"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:147",
+      "name": "make-plural",
+      "version": "7.5.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Unicode-DFS-2016"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "make-plural"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:148",
+      "name": "memoize-one",
+      "version": "5.2.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "memoize-one"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:149",
+      "name": "nanoid",
+      "version": "3.3.20",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "nanoid"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:150",
+      "name": "nullthrows",
+      "version": "1.1.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "nullthrows"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:151",
+      "name": "promise",
+      "version": "8.3.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "promise"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:152",
+      "name": "react",
+      "version": "19.3.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:153",
+      "name": "react-fast-compare",
+      "version": "3.2.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-fast-compare"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:154",
+      "name": "react-freeze",
+      "version": "1.0.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-freeze"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:155",
+      "name": "react-native",
+      "version": "0.88.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-native"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:156",
+      "name": "react-native-safe-area-context",
+      "version": "5.11.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-native-safe-area-context"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:157",
+      "name": "react-native-screens",
+      "version": "4.30.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-native-screens"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:158",
+      "name": "react-native-webview",
+      "version": "14.0.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "react-native-webview"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:159",
+      "name": "regenerator-runtime",
+      "version": "0.13.11",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "regenerator-runtime"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:160",
+      "name": "scheduler",
+      "version": "0.28.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "scheduler"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:161",
+      "name": "stacktrace-parser",
+      "version": "0.1.11",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "stacktrace-parser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:162",
+      "name": "standard-navigation",
+      "version": "0.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "standard-navigation"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:163",
+      "name": "warn-once",
+      "version": "0.1.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "warn-once"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:164",
+      "name": "whatwg-fetch",
+      "version": "3.6.20",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "whatwg-fetch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:165",
+      "name": "whatwg-url-minimum",
+      "version": "0.2.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "whatwg-url-minimum"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urn:fhem-control:build17:166",
+      "name": "escape-string-regexp",
+      "version": "4.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "metro-javascript"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "escape-string-regexp"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:167",
+      "name": "Ionicons.ttf",
+      "version": "8.0.13",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Ionic Ionicons font artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:168",
+      "name": "assets/node_modules/expo-router/assets/pkg.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Expo Router asset"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:169",
+      "name": "assets/node_modules/expo-router/assets/unmatched.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Expo Router asset"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:170",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/back-icon@3x.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:171",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/back-icon@2x.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:172",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/search-icon@2x.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:173",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon@3x.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:174",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/back-icon.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:175",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon@2x.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:176",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/search-icon@3x.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:177",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/close-icon.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:178",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/back-icon-mask.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:179",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/close-icon@2x.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:180",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/close-icon@3x.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:181",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:182",
+      "name": "assets/node_modules/expo-router/assets/react-navigation/elements/search-icon.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "React Navigation elements artwork"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:183",
+      "name": "assets/node_modules/expo-router/assets/file.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Expo Router asset"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:184",
+      "name": "assets/node_modules/expo-router/assets/forward.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Expo Router asset"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:185",
+      "name": "assets/node_modules/expo-router/assets/error.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Expo Router asset"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:186",
+      "name": "assets/node_modules/expo-router/assets/sitemap.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Expo Router asset"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "urn:fhem-control:build17:187",
+      "name": "assets/node_modules/expo-router/assets/arrow_down.png",
+      "version": "asset",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "fhem-control:kind",
+          "value": "signed-IPA-asset"
+        },
+        {
+          "name": "fhem-control:rights-work",
+          "value": "Expo Router asset"
+        }
+      ]
+    }
+  ]
+}
